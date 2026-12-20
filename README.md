@@ -90,6 +90,8 @@ The protein folding problem consists of three closely related puzzles:
 
 * [:book: Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3041641/)
 
+[FastaToPDB](https://fastatopdb.com/) - free web toolkit, no account needed: fetches AlphaFold DB models or predicts with Boltz-2, compares models with PDB entries, and prepares receptors for AutoDock Vina (PDBQT, docking box, config)
+
 [Gnina](https://github.com/gnina/gnina) - deep learning framework for molecular docking -inside deepchem (/dock/pose_generation.py)
 
 [GOMoDo](https://gomodo.grs.kfa-juelich.de/php/about.php) - GPCR online modeling and docking server
